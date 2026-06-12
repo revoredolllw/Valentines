@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ilovemybf.com</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Happy valentines day! </h1>
+
+<div class="abas">
+    <button onclick="mostrar('historia')">Our story</button>
+    <button onclick="mostrar('cartas')">Letters</button>
+    <button onclick="mostrar('valentines')">Valentines</button>
+</div>
+
+<div id="historia" class="conteudo ativo">
+    <h2>Our love story</h2>
+    <h3>
+    <p>
+        It's already been 11 months since we got together,
+        <br>
+         yet I still remember our whole story as if it happened yesterday.
+         <br>
+          Sometimes I wish I could go back in time just to feel the excitement
+          <br>
+           of the first time you told me you loved me, 
+           <br>
+           or when you asked me to be your girlfriend.
+<br>
+Spending these 11 months by your side has been more than an honor, 
+<br>
+because I know I've been lucky enough to spend almost 
+<br>
+a whole year with the most precious boy in the world.
+<br>
+I love you so much, happy Valentine's Day! ❤️
+    </p>
+    </h3>
+</div>
+
+<div id="cartas" class="conteudo">
+    <h2>Cartas de Amor 💌</h2>
+
+    <div class="carta" onclick="abrirCarta(this)">
+        💌 Letter 1
+        <div class="papel">I wish I could stop the world right now,
+Making our feelings last forever at last.
+And announce to the universe
+That nothing will ever separate us, my love.
+
+I wish I could be the skin on your body,
+So I could stay close to you all the time.
+And only then fulfill
+My desire to love you, my love.</div>
+    </div>
+
+    <div class="carta" onclick="abrirCarta(this)">
+        💌 Letter 2
+        <div class="papel">You know that you're all I think about,
+And you say you're always thinking of me too.
+Maybe so, if that's true,
+Then you need to let go of saying no.
+
+I don't know what's gotten into you, you don't want my warmth.
+Saint George, please, lend me your dragon.
+It would be easier to learn Japanese through Braille
+Than for you to decide whether you'll give in or not.</div>
+    </div>
+
+    <div class="carta" onclick="abrirCarta(this)">
+        💌 Letter 3
+        <div class="papel">And I feel enchanted,
+Like I'm taking a risk.
+Your eyes are simply beautiful,
+Yet they no longer reveal a thing.
+Handsome boy,
+And all I want is to keep looking at you</div>
+    </div>
+
+    <div class="carta" onclick="abrirCarta(this)">
+        💌 Letter 4
+        <div class="papel">And in the middle of so many people, I found you.
+Among so many boring people, with no charm at all, you came along.
+And I, who thought I'd never fall in love
+Again in my life.
+
+So please, don't go away.
+So please, never leave me, ever again.
+So please, don't go, don't go away.</div>
+    </div>
+</div>
+
+<div id="valentines" class="conteudo">
+    <h2>Do you Wanna be my valentine?</h2>
+
+    <div class="botoes">
+        <button class="sim" onclick="mostrar('amor')">Yes!</button>
+        <button class="nao" id="nao">No :c</button>
+    </div>
+</div>
+  
+  <div id="amor" class="conteudo">
+    <h2>I love you</h2>
+
+    <p>
+        Thank you for choosing me every single day, for staying by my side even when I'm annoying, grumpy, mean... 
+    </p>
+
+    <p>
+        well, you know how I can be sometimes. Thank you for your patience, your kindness, and for loving me through all my flaws.
+    </p>
+
+    <p>
+        You make my days brighter, and I'm so grateful to have you in my life.
+    </p>
+
+    <p>
+        Not a single word can explain the love that I feel for you
+    </p>
+</div>
+
+<script>
+function mostrar(id){
+    document.querySelectorAll(".conteudo").forEach(sec=>{
+        sec.classList.remove("ativo");
+    });
+    document.getElementById(id).classList.add("ativo");
+}
+
+function abrirCarta(carta){
+    carta.classList.toggle("aberta");
+}
+
+const nao = document.getElementById("nao");
+
+nao.addEventListener("mouseover", () => {
+    const x = Math.random() * (window.innerWidth - 150);
+    const y = Math.random() * (window.innerHeight - 100);
+
+    nao.style.position = "fixed";
+    nao.style.left = x + "px";
+    nao.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
